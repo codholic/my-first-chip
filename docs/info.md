@@ -1,20 +1,13 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+An 8-bit counter. While input 0 (ui_in[0]) is 1, it adds 1 on every rising clock edge.
+The count is shown on the 8 outputs (uo_out). Reset sets it to 0.
 
 ## How to test
 
-Explain how to use your project
+Reset the chip, set input 0 to 1 and give clock pulses: the outputs count 0, 1, 2, ...
+Set input 0 to 0 and the count stays.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None.
